@@ -153,18 +153,18 @@ Exploring and building with:
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Milan-960&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Milan-960&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="49%" height="180em"
+       src="https://github-stats-extended.vercel.app/api?username=Milan-960&show_icons=true&theme=tokyonight&hide_border=true"
+       alt="Milan's GitHub Statistics" />
+  <img width="49%" height="180em"
+       src="https://streak-stats.demolab.com/?user=Milan-960&theme=tokyonight&hide_border=true"
+       alt="Milan's GitHub Contribution Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Milan-960&theme=tokyonight&hide_border=true" />
-</p>
+## 📈 Contribution Activity
 
 <p align="center">
-  <a href="https://github.com/Milan-960/Milan-960">
-    <img src="https://github.com/Milan-960/Milan-960/blob/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-  </a>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Milan-960&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity" />
 </p>
 
 ---

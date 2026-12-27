@@ -163,9 +163,7 @@ Exploring and building with:
 
 ## 📈 Contribution Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Milan-960&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity" />
-</p>
+<p align="center">   <a href="https://github.com/Milan-960/Milan-960">     <img src="https://github.com/Milan-960/Milan-960/blob/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />   </a> </p>
 
 ---
 
